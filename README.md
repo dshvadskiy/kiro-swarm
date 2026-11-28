@@ -6,6 +6,7 @@ A `/swarm` skill and companion custom agents for **Kiro CLI** (`kiro-cli` 3.5+),
 
 - [`skills/swarm/SKILL.md`](skills/swarm/SKILL.md) — `/swarm` coordinator workflow with pre-flight charter extraction, read-only audit mode, build/migration mode, shared board (`/tmp/kiro-swarm-<slug>.md`), worker brief template, and bounded adversarial verification.
 - [`templates/swarm-charter.md`](templates/swarm-charter.md) — optional drop-in charter template for `.kiro/steering/swarm-charter.md` (or `AGENTS.md`).
+- [`CHEATSHEET.md`](CHEATSHEET.md) — quick reference combining `kiro-swarm` with `mattpocock/skills` (`/wayfinder`, `/grill-me`, `/to-spec`, `/to-tickets`, `/tdd`).
 - Custom agents (`agents/*.json`):
 
 | Agent | Role | Tool Scope |
